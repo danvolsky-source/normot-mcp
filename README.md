@@ -1,6 +1,6 @@
 # NORMOT MCP server
 
-A remote [Model Context Protocol](https://modelcontextprotocol.io) server for [NORMOT](https://normot.co.il), a database of Israeli building and planning norms: laws, regulations, ministry and agency guidelines, municipal spatial guidelines (הנחיות מרחביות) and references to SII standards. About 120,000 norms, each with a permanent URL, its source document and section, dates in force, and a record of how its text was checked against the printed source.
+A remote [Model Context Protocol](https://modelcontextprotocol.io) server for [NORMOT](https://normot.co.il), a database of Israeli regulatory norms: laws, regulations, ministry and agency guidelines, municipal spatial guidelines (הנחיות מרחביות) and references to SII standards — building and planning, fire safety, business licensing, health and food, work safety, environment, consumer protection and more. About 148,000 norms, each with a permanent URL, its source document and section, dates in force, and a record of how its text was checked against the printed source.
 
 It lets AI assistants and agents (Claude, ChatGPT, Cursor and other MCP clients) look norms up directly and cite them.
 
