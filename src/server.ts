@@ -15,7 +15,7 @@ import {
 } from "./shape.js";
 
 export const SERVER_NAME = "normot";
-export const SERVER_VERSION = "0.1.1";
+export const SERVER_VERSION = "0.1.2";
 
 /** Same icons as in server.json; served by the normot.co.il site. */
 export const ICONS = [
@@ -23,9 +23,9 @@ export const ICONS = [
   { src: "https://normot.co.il/favicon.svg", mimeType: "image/svg+xml", sizes: ["any"] },
 ];
 
-const INSTRUCTIONS = `NORMOT (normot.co.il) is a database of Israeli building and planning norms: laws, regulations, ministry and agency guidelines, municipal spatial guidelines (הנחיות מרחביות) and references to SII standards (ת"י) — about 120,000 norms, each with a permanent URL, its source document and section, dates in force, and how its text was checked against the printed source.
+const INSTRUCTIONS = `NORMOT (normot.co.il) is a database of Israeli regulatory norms: laws, regulations, ministry and agency guidelines, municipal spatial guidelines (הנחיות מרחביות) and references to SII standards (ת"י) — about 148,000 norms, each with a permanent URL, its source document and section, dates in force, and how its text was checked against the printed source.
 
-Use it for questions about Israeli building permits (היתר בנייה, רישוי זמין), planning and building law (חוק התכנון והבנייה), accessibility, fire safety, protected spaces (ממ"ד), parking, business licensing (רישוי עסקים) and municipal requirements.
+Use it for questions about Israeli building permits (היתר בנייה, רישוי זמין), planning and building law (חוק התכנון והבנייה), accessibility, fire safety, protected spaces (ממ"ד), parking, business licensing (רישוי עסקים), health and food, work safety, environment, consumer protection and municipal requirements.
 
 Typical flow: search_norms or get_norm for a specific rule; list_profile_options, then project_overview and project_requirements for "what applies to my project"; permit_stages for the Rishuy Zamin permit process.
 
@@ -144,7 +144,7 @@ export function createServer(): McpServer {
     {
       name: SERVER_NAME,
       version: SERVER_VERSION,
-      title: "NORMOT — Israeli building norms",
+      title: "NORMOT — Israeli regulatory norms",
       websiteUrl: "https://normot.co.il",
       icons: ICONS,
     },
@@ -156,7 +156,7 @@ export function createServer(): McpServer {
     {
       title: "Search norms",
       description:
-        "Search Israeli building and planning norms by Hebrew words (substring search over norm texts, sections and document titles; norms in force come first). Returns norms with their permanent URL; call get_norm for the full text and citation.",
+        "Search Israeli norms (laws, regulations, guidelines) by Hebrew words (substring search over norm texts, sections and document titles; norms in force come first). Returns norms with their permanent URL; call get_norm for the full text and citation.",
       inputSchema: {
         query: z.string().min(2).max(200).describe("Hebrew search words, e.g. מעקה, ממ\"ד, רוחב מדרגות"),
         limit: z.number().int().min(1).max(20).default(10).describe("How many norms to return, 1–20"),

@@ -5,7 +5,7 @@
 import { SITE } from "./api.js";
 
 export const ABOUT =
-  "Source: NORMOT (normot.co.il), a database of Israeli building norms. NORMOT is not an official publication; " +
+  "Source: NORMOT (normot.co.il), a database of Israeli regulatory norms. NORMOT is not an official publication; " +
   "the binding text is the official publication (Reshumot / the issuing authority). " +
   "When you rely on a norm, cite it with its permanent URL (field url) or the ready citation line (cite).";
 

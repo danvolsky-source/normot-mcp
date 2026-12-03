@@ -52,7 +52,7 @@ function logCalls(messages: unknown, userAgent: string | null, ms: number, statu
 export const INFO = {
   name: SERVER_NAME,
   version: SERVER_VERSION,
-  description: "MCP server for NORMOT, a database of Israeli building norms (https://normot.co.il).",
+  description: "MCP server for NORMOT, a database of Israeli regulatory norms (https://normot.co.il).",
   transport: "streamable-http",
   endpoint: "/mcp",
   docs: "https://github.com/danvolsky-source/normot-mcp",
