@@ -1,6 +1,6 @@
 # NORMOT MCP server
 
-A remote [Model Context Protocol](https://modelcontextprotocol.io) server for [NORMOT](https://normot.co.il), a database of Israeli regulatory norms: laws, regulations, ministry and agency guidelines, municipal spatial guidelines (הנחיות מרחביות) and references to SII standards — building and planning, fire safety, business licensing, health and food, work safety, environment, consumer protection and more. About 148,000 norms, each with a permanent URL, its source document and section, dates in force, and a record of how its text was checked against the printed source.
+A remote [Model Context Protocol](https://modelcontextprotocol.io) server for [NORMOT](https://normot.co.il), a database of Israeli regulatory norms: laws, regulations, ministry and agency guidelines, municipal spatial guidelines (הנחיות מרחביות) and references to SII standards — building and planning, fire safety, business licensing, health and food, work safety, environment, consumer protection and more. About 336,000 norms, each with a permanent URL, its source document and section, dates in force, and a record of how its text was checked against the printed source.
 
 It lets AI assistants and agents (Claude, ChatGPT, Cursor and other MCP clients) look norms up directly and cite them.
 
@@ -25,7 +25,9 @@ Norm texts are in Hebrew, as in the source. NORMOT is not an official publicatio
 
 ## Connect
 
-**Claude** (claude.ai, Claude Desktop): Settings → Connectors → Add custom connector → URL `https://mcp.normot.co.il/mcp`.
+**Claude** (claude.ai, Claude Desktop): Settings → Connectors → Add → Add custom connector → name `NORMOT`, URL `https://mcp.normot.co.il/mcp`, no sign-in.
+
+**ChatGPT** (web, plans with Developer mode): Settings → Apps (Connectors) → Advanced settings → turn on Developer mode → Create → URL `https://mcp.normot.co.il/mcp`, authentication: No authentication.
 
 **Claude Code:**
 
@@ -38,6 +40,15 @@ claude mcp add --transport http normot https://mcp.normot.co.il/mcp
 ```json
 { "mcpServers": { "normot": { "command": "npx", "args": ["-y", "mcp-remote", "https://mcp.normot.co.il/mcp"] } } }
 ```
+
+### בעברית
+
+NORMOT מחבר את Claude או ChatGPT ישירות למאגר הנורמות הישראליות (חוקים, תקנות, הנחיות משרדים, חוקי עזר והנחיות מרחביות), עם קישור קבוע ומקור לכל נורמה. חינם, לקריאה בלבד, בלי הרשמה.
+
+- **Claude:** הגדרות ← Connectors ← Add ← Add custom connector ← שם `NORMOT`, כתובת `https://mcp.normot.co.il/mcp`.
+- **ChatGPT:** הגדרות ← Apps ← Advanced settings ← Developer mode ← Create ← כתובת `https://mcp.normot.co.il/mcp`, ללא אימות.
+
+אחר כך אפשר לשאול, למשל: «מה הגובה המינימלי של מעקה בגג לפי התקנות? תן מקור».
 
 ## How it works
 

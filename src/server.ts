@@ -23,7 +23,7 @@ export const ICONS = [
   { src: "https://normot.co.il/favicon.svg", mimeType: "image/svg+xml", sizes: ["any"] },
 ];
 
-const INSTRUCTIONS = `NORMOT (normot.co.il) is a database of Israeli regulatory norms: laws, regulations, ministry and agency guidelines, municipal spatial guidelines (הנחיות מרחביות) and references to SII standards (ת"י) — about 148,000 norms, each with a permanent URL, its source document and section, dates in force, and how its text was checked against the printed source.
+const INSTRUCTIONS = `NORMOT (normot.co.il) is a database of Israeli regulatory norms: laws, regulations, ministry and agency guidelines, municipal spatial guidelines (הנחיות מרחביות) and references to SII standards (ת"י) — about 336,000 norms, each with a permanent URL, its source document and section, dates in force, and how its text was checked against the printed source.
 
 Use it for questions about Israeli building permits (היתר בנייה, רישוי זמין), planning and building law (חוק התכנון והבנייה), accessibility, fire safety, protected spaces (ממ"ד), parking, business licensing (רישוי עסקים), health and food, work safety, environment, consumer protection and municipal requirements.
 
