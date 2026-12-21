@@ -56,6 +56,10 @@ The server is a thin, stateless layer over the public [NORMOT read API](https://
 
 It logs one line per call (method, tool name, client name, timing), never the arguments.
 
+## Privacy
+
+No accounts, no sign-in, read-only public data. The server keeps daily usage counters (method, tool, client name, User-Agent) and, for `search_norms` only, the search text, so we can see which norms people look for. No IP addresses, names or conversation content. Full policy: <https://mcp.normot.co.il/privacy>. Contact: info@normot.co.il.
+
 ## Develop
 
 ```sh
