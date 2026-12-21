@@ -58,6 +58,7 @@ export const INFO = {
   docs: "https://github.com/danvolsky-source/normot-mcp",
   api: "https://normot.co.il/api",
   terms: "https://normot.co.il/terms",
+  privacy: "https://mcp.normot.co.il/privacy",
 };
 
 export async function handleMcp(req: Request, defer?: Defer): Promise<Response> {
